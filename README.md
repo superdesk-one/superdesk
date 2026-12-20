@@ -43,7 +43,7 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 
 ## How it works
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.png"><img alt="How Superdesk works: find a coin, check the move, decide with a chart, alerts or an AI agent" src="assets/workflow-light.png" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-dark.png"><img alt="How Superdesk works: find a coin, check the move, decide with a chart, alerts or an AI agent" src="assets/steps-light.png" width="100%"></picture>
 
 1. **Find.** Open the [Screener](https://superdesk.one/radar/screener/) or [Spikes](https://superdesk.one/radar/spikes/) and pick a coin that moves.
 2. **Check.** Look at [Open Interest](https://superdesk.one/radar/open-interest/), [Funding Stress](https://superdesk.one/radar/funding-stress/) and [Toxicity](https://superdesk.one/radar/toxicity/): is it new money, a squeeze, or a risky token?
