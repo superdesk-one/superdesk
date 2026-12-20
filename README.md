@@ -51,39 +51,56 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 
 ## The 19 radars
 
-### Find a move
+The same 4 groups stand in the menu of the site.
+
+<a href="https://superdesk.one/radar/screener/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radars-dark.png"><img alt="The 19 Superdesk radars in 4 groups: market, signals, capital and crowd" src="assets/radars-light.png" width="100%"></picture></a>
+
+### Market
+
+What kind of day it is.
 
 | Radar | What it shows |
 |---|---|
 | [Screener](https://superdesk.one/radar/screener/) | A sieve for coins: only the ones that meet your terms stay. Movers, volume, funding, sector |
+| [Daily Read](https://superdesk.one/radar/daily-read/) | The main things of the market day, in short |
+| [Market Regime](https://superdesk.one/radar/market-regime/) | A market thermometer from 0 to 100 |
+
+### Signals
+
+What a coin is doing now.
+
+| Radar | What it shows |
+|---|---|
 | [Spikes](https://superdesk.one/radar/spikes/) | Sudden jumps in volume and price on Binance, Bybit, OKX and Hyperliquid, with Telegram alerts |
-| [SuperTrend](https://superdesk.one/radar/supertrend/) | Trend direction by timeframe. Green is up, red is down. Also for [stocks and indices](https://superdesk.one/radar/supertrend/tradfi/) |
 | [Breakout Radar](https://superdesk.one/radar/breakout-radar/) | Coins that have come close to their yearly high |
-| [Social Radar](https://superdesk.one/radar/attention/) | Coins people started to talk about on X |
-| [Sector](https://superdesk.one/radar/sector/) | Which group gains weight: games, AI, memes and others |
+| [SuperTrend](https://superdesk.one/radar/supertrend/) | Trend direction by timeframe. Green is up, red is down. Also for [stocks and indices](https://superdesk.one/radar/supertrend/tradfi/) |
+| [Toxicity](https://superdesk.one/radar/toxicity/) | SD Score of a token: the warning signs to see before you research it further |
 | [Relative Strength](https://superdesk.one/radar/relative-strength/) | Coins the market favors today |
 
-### See who is behind it
+### Capital
+
+Where the big money goes.
 
 | Radar | What it shows |
 |---|---|
-| [Open Interest](https://superdesk.one/radar/open-interest/) | Where futures positions grow or close, by coin |
-| [Funding Stress](https://superdesk.one/radar/funding-stress/) | Where longs or shorts pay unusually much to keep a position |
+| [Sector](https://superdesk.one/radar/sector/) | Which group gains weight: games, AI, memes and others |
+| [Buyback Radar](https://superdesk.one/radar/buyback-radar/) | Projects that buy back their own tokens, and how much they earn |
+| [Supply Flow](https://superdesk.one/radar/supply-flow/) | Calendar of token unlocks, next to the usual trading volume |
+| [Cross-chain Flow](https://superdesk.one/radar/cross-chain-flow/) | Which network money comes to, and which it leaves |
+| [Whale Accumulation](https://superdesk.one/radar/whale-accumulation/) | Which large holders add to a coin and which reduce it |
+
+### Crowd
+
+What people say and how they bet.
+
+| Radar | What it shows |
+|---|---|
+| [Social radar](https://superdesk.one/radar/attention/) | Coins people started to talk about on X |
+| [ETF Flow](https://superdesk.one/radar/etf-flows/) | Money in and out of US spot Bitcoin, Ether and Solana funds |
 | [Liquidations](https://superdesk.one/radar/liquidations/) | Forced closings of longs and shorts, by exchange |
 | [Delta](https://superdesk.one/radar/delta/) | Buyers against sellers, on spot and on futures |
-| [Whale Accumulation](https://superdesk.one/radar/whale-accumulation/) | Which large holders add to a coin and which reduce it |
-| [ETF Flows](https://superdesk.one/radar/etf-flows/) | Money in and out of US spot Bitcoin, Ether and Solana funds |
-| [Cross-chain Flow](https://superdesk.one/radar/cross-chain-flow/) | Which network money comes to, and which it leaves |
-
-### Check the risk and the market
-
-| Radar | What it shows |
-|---|---|
-| [Toxicity](https://superdesk.one/radar/toxicity/) | SD Score of a token: the warning signs to see before you research it further |
-| [Supply Flow](https://superdesk.one/radar/supply-flow/) | Calendar of token unlocks, next to the usual trading volume |
-| [Buyback Radar](https://superdesk.one/radar/buyback-radar/) | Projects that buy back their own tokens, and how much they earn |
-| [Market Regime](https://superdesk.one/radar/market-regime/) | A market thermometer from 0 to 100 |
-| [Daily Read](https://superdesk.one/radar/daily-read/) | The main things of the market day, in short |
+| [Funding Stress](https://superdesk.one/radar/funding-stress/) | Where longs or shorts pay unusually much to keep a position |
+| [Open Interest](https://superdesk.one/radar/open-interest/) | Where futures positions grow or close, by coin |
 
 ## Charts
 
