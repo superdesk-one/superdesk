@@ -2,22 +2,22 @@
 
 # Superdesk
 
-**The crypto research desk: a screener, live charts and 19 market radars in one place.**
+**The crypto research desk: a screener, live charts and 20 market radars in one place.**
 
 See what moved, find out who is behind the move, and check what could go wrong before you act.<br>
 Spikes · open interest · funding · liquidations · whales · unlocks · ETF flows · token checks.<br>
 Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 
 [![Website](https://img.shields.io/badge/website-superdesk.one-05A36D)](https://superdesk.one)
-[![Radars](https://img.shields.io/badge/radars-19-024830)](https://superdesk.one/radar/screener/)
+[![Radars](https://img.shields.io/badge/radars-20-024830)](https://superdesk.one/radar/screener/)
 [![Languages](https://img.shields.io/badge/languages-14-3b82f6)](#languages)
 [![MCP server](https://img.shields.io/badge/MCP-server-8B98A5)](https://superdesk.one/mcp-server/)
 [![Status](https://img.shields.io/badge/status-closed%20beta-ffce54)](#access)
 [![Follow @superdesk_one on X](https://img.shields.io/badge/Follow-%40superdesk__one-000000?logo=x&logoColor=white)](https://x.com/superdesk_one)
 
-**[▶ Open Superdesk](https://superdesk.one)** · [Guide](https://superdesk.one/docs/guide/) · [All radars](#the-19-radars) · [AI agents](#for-ai-agents) · [Pricing](https://superdesk.one/pricing/) · **[Follow on X](https://x.com/superdesk_one)**
+**[▶ Open Superdesk](https://superdesk.one)** · [Guide](https://superdesk.one/docs/guide/) · [All radars](#the-20-radars) · [AI agents](#for-ai-agents) · [Pricing](https://superdesk.one/pricing/) · **[Follow on X](https://x.com/superdesk_one)**
 
-<a href="https://superdesk.one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><img alt="Superdesk: one desk, the whole market picture. A crypto screener, charts and 19 market radars in 14 languages" src="assets/hero-light.png" width="100%"></picture></a>
+<a href="https://superdesk.one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><img alt="Superdesk: one desk, the whole market picture. A crypto screener, charts and 20 market radars in 14 languages" src="assets/hero-light.png" width="100%"></picture></a>
 
 </div>
 
@@ -25,7 +25,7 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 
 | | |
 |---|---|
-| Market radars | **19**, from volume spikes to token unlocks |
+| Market radars | **20**, from volume spikes to token unlocks |
 | Languages | **14**, the whole interface and not only the home page |
 | SD Score | **1 to 100** for a coin: liquidity, age, supply, attention, support and contract safety |
 | Tools for AI agents | **5** MCP tools and **3** live WebSocket channels |
@@ -49,11 +49,11 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 2. **Check.** Look at [Open Interest](https://superdesk.one/radar/open-interest/), [Funding Stress](https://superdesk.one/radar/funding-stress/) and [Toxicity](https://superdesk.one/radar/toxicity/): is it new money, a squeeze, or a risky token?
 3. **Decide.** Open the chart, set a Telegram alert, or ask your AI agent to compare several coins.
 
-## The 19 radars
+## The 20 radars
 
 The same 4 groups stand in the menu of the site.
 
-<a href="https://superdesk.one/radar/screener/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radars-dark.png"><img alt="The 19 Superdesk radars in 4 groups: market, signals, capital and crowd" src="assets/radars-light.png" width="100%"></picture></a>
+<a href="https://superdesk.one/radar/screener/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radars-dark.png"><img alt="The 20 Superdesk radars in 4 groups: market, signals, capital and crowd" src="assets/radars-light.png" width="100%"></picture></a>
 
 ### Market
 
@@ -62,6 +62,7 @@ What kind of day it is.
 | Radar | What it shows |
 |---|---|
 | [Screener](https://superdesk.one/radar/screener/) | A sieve for coins: only the ones that meet your terms stay. Movers, volume, funding, sector |
+| [Trading theses](https://superdesk.one/radar/theses/) | Coins on the desk's list right now: why each one is there, and its facts at entry and now |
 | [Daily Read](https://superdesk.one/radar/daily-read/) | The main things of the market day, in short |
 | [Market Regime](https://superdesk.one/radar/market-regime/) | A market thermometer from 0 to 100 |
 
@@ -173,7 +174,7 @@ Current terms are on the [pricing page](https://superdesk.one/pricing/).
 
 ## Questions
 
-**What is Superdesk?** A website for crypto research. It puts a screener, charts and 19 radars in one place and explains what each number means.
+**What is Superdesk?** A website for crypto research. It puts a screener, charts and 20 radars in one place and explains what each number means.
 
 **Is it free?** Some sections are open with no account. Pro is free by invite while the beta lasts, and no card is needed.
 
