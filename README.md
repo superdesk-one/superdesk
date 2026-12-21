@@ -121,11 +121,28 @@ Connect the bot once, and the radars you choose write to you: volume spikes, tre
 
 The [Superdesk MCP server](https://superdesk.one/mcp-server/) gives an AI agent the same live radars, read-only. It works with Claude, Claude Code, Cursor, Codex, Windsurf and VS Code.
 
-| | |
+**Connect in 3 steps**
+
+1. Create an API key on [superdesk.one](https://superdesk.one): **Account → MCP**. It comes with the MCP + PRO plan.
+2. Add the server to your agent. In Claude Code it is one command:
+
+   ```bash
+   claude mcp add --transport http superdesk https://superdesk.one/mcp --header "Authorization: Bearer YOUR_API_KEY"
+   ```
+
+3. Ask: *which coins have unusual funding right now?*
+
+| Your agent | Steps |
 |---|---|
-| What an agent can ask | A market overview, one radar, one coin, or several at once |
-| How to connect | An API key from your account, or pay per call in USDC with x402 and no account |
-| Setup | Under a minute. The steps for each app are on the [MCP page](https://superdesk.one/mcp-server/) |
+| Claude Code | [One command](mcp/README.md#claude-code) |
+| Claude on the web and desktop | [Custom connector](mcp/README.md#claude-on-the-web-and-desktop) |
+| Cursor | [`.cursor/mcp.json`](mcp/README.md#cursor) |
+| Codex | [`config.toml`](mcp/README.md#codex) |
+| VS Code | [`.vscode/mcp.json`](mcp/README.md#vs-code) |
+| Windsurf | [`mcp_config.json`](mcp/README.md#windsurf) |
+| Agent with a Solana wallet | [Pay per call with x402, no account](mcp/README.md#without-an-account-x402) |
+
+All tools and answers to common problems are in [mcp/README.md](mcp/README.md).
 
 ## Learn
 
