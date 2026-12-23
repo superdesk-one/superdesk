@@ -2,10 +2,10 @@
 
 # Superdesk
 
-**The crypto research desk: a screener, live charts and 20 market radars in one place.**
+**The research desk for tokenized stocks, RWA, IPOs and crypto: a screener, live charts and 20 market radars in one place.**
 
 See what moved, find out who is behind the move, and check what could go wrong before you act.<br>
-Spikes · open interest · funding · liquidations · whales · unlocks · ETF flows · token checks.<br>
+Token price against share price · spikes · open interest · funding · liquidations · whales · unlocks · ETF flows.<br>
 Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 
 [![Website](https://img.shields.io/badge/website-superdesk.one-05A36D)](https://superdesk.one)
@@ -15,9 +15,9 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 [![Status](https://img.shields.io/badge/status-closed%20beta-ffce54)](#access)
 [![Follow @superdesk_one on X](https://img.shields.io/badge/Follow-%40superdesk__one-000000?logo=x&logoColor=white)](https://x.com/superdesk_one)
 
-**[▶ Open Superdesk](https://superdesk.one)** · [Guide](https://superdesk.one/docs/guide/) · [All radars](#the-20-radars) · [AI agents](#for-ai-agents) · [Pricing](https://superdesk.one/pricing/) · **[Follow on X](https://x.com/superdesk_one)**
+**[▶ Open Superdesk](https://superdesk.one)** · [Guide](https://superdesk.one/docs/guide/) · [Stocks & RWA](#tokenized-stocks-rwa-and-ipos) · [All radars](#the-20-radars) · [AI agents](#for-ai-agents) · [Pricing](https://superdesk.one/pricing/) · **[Follow on X](https://x.com/superdesk_one)**
 
-<a href="https://superdesk.one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><img alt="Superdesk: one desk, the whole market picture. A crypto screener, charts and 20 market radars in 14 languages" src="assets/hero-light.png" width="100%"></picture></a>
+<a href="https://superdesk.one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><img alt="Superdesk: one desk, the whole market picture. Tokenized stocks, RWA, IPOs and crypto: a screener, charts and 20 radars in 14 languages" src="assets/hero-light.png" width="100%"></picture></a>
 
 </div>
 
@@ -25,7 +25,8 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 
 | | |
 |---|---|
-| Market radars | **20**, from volume spikes to token unlocks |
+| Market radars | **20**, from volume spikes to token unlocks. 5 of them also cover stocks, ETFs and commodities |
+| Tokenized stocks and RWA | more than **350** companies, funds and commodities from **11** providers in one table |
 | Languages | **14**, the whole interface and not only the home page |
 | SD Score | **1 to 100** for a coin: liquidity, age, supply, attention, support and contract safety |
 | Tools for AI agents | **5** MCP tools and **3** live WebSocket channels |
@@ -34,12 +35,29 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 
 ## Why Superdesk
 
-- **One place instead of ten tabs.** Price, volume, futures positions, whales, unlocks and the talk on X sit next to each other, by coin.
-- **Starts from a question.** "What jumped today?", "Who is buying?", "Can I trust this coin?" Each radar answers one question and links to the next one.
+- **One place instead of ten tabs.** Price, volume, futures positions, whales, unlocks and the talk on X sit next to each other, for a coin or a stock.
+- **Stocks and crypto side by side.** One switch turns a radar from crypto to stocks, ETFs and commodities.
+- **Starts from a question.** "What jumped today?", "Is this token cheaper than the share?", "Can I trust this coin?" Each radar answers one question and links to the next one.
 - **Plain language.** Every number has a short explanation next to it. A new reader does not need a dictionary.
 - **Data with a date.** Each board shows the time of its data. When data is old, the page says so.
 - **Alerts where you already are.** Radar alerts come to Telegram, with the filters you set.
 - **Ready for AI.** Claude, Cursor and Codex can read the same radars through the MCP server, read-only.
+
+## Tokenized stocks, RWA and IPOs
+
+The [Stocks & RWA table](https://superdesk.one/tokenized-stocks/) puts every token and perpetual of a company next to the price of the real share.
+
+| Question | What the table shows |
+|---|---|
+| Is the token above or below the share? | The gap in percent, for each provider, now and over 72 hours |
+| Where does it trade? | Tokens and perpetuals of one company in one row, sorted by turnover |
+| Is that price real? | Markets with little trade are marked and stand apart |
+| What happens when the US market sleeps? | A separate view for the hours when the exchange is closed |
+| Which companies are near a listing? | IPO and pre-IPO markets in the same table |
+
+5 radars have a TradFi side for stocks, ETFs, indices and commodities: [Screener](https://superdesk.one/radar/screener/?market=tradfi), [Trading theses](https://superdesk.one/radar/theses/?market=tradfi), [Daily Read](https://superdesk.one/lab/tradfi-daily-read/), [SuperTrend](https://superdesk.one/radar/supertrend/tradfi/) and [Spikes](https://superdesk.one/radar/spikes/?market=tradfi).
+
+A token of a share is not always the share itself: read the provider's documents for the rights it gives. Superdesk shows prices, sells no tokens and is not affiliated with the providers.
 
 ## How it works
 
@@ -62,7 +80,7 @@ What kind of day it is.
 | Radar | What it shows |
 |---|---|
 | [Screener](https://superdesk.one/radar/screener/) | A sieve for coins: only the ones that meet your terms stay. Movers, volume, funding, sector |
-| [Trading theses](https://superdesk.one/radar/theses/) | Coins on the desk's list right now: why each one is there, and its facts at entry and now |
+| [Trading theses](https://superdesk.one/radar/theses/) | Coins on the desk's list right now: why each one is there, its facts when it came on the radar and now, and the price that proves the idea wrong |
 | [Daily Read](https://superdesk.one/radar/daily-read/) | The main things of the market day, in short |
 | [Market Regime](https://superdesk.one/radar/market-regime/) | A market thermometer from 0 to 100 |
 
@@ -116,7 +134,12 @@ What people say and how they bet.
 
 ## Telegram alerts
 
-Connect the bot once, and the radars you choose write to you: volume spikes, trend changes, liquidations and more. You set the filters in your account. Start on the [Spikes page](https://superdesk.one/radar/spikes/).
+Connect a bot once, set the filters, and it writes to you.
+
+| Bot | What it sends |
+|---|---|
+| [@Super_desk_bot](https://t.me/Super_desk_bot) | The radars you choose: volume spikes, SuperTrend changes, theses, liquidations and a daily digest |
+| [@SuperDesk_ai](https://t.me/SuperDesk_ai) | Your own price alerts: a level or a move on any coin |
 
 ## For AI agents
 
@@ -174,7 +197,9 @@ Current terms are on the [pricing page](https://superdesk.one/pricing/).
 
 ## Questions
 
-**What is Superdesk?** A website for crypto research. It puts a screener, charts and 20 radars in one place and explains what each number means.
+**What is Superdesk?** A website for research on tokenized stocks, RWA, IPOs and crypto. It puts a screener, charts and 20 radars in one place and explains what each number means.
+
+**Can I buy a tokenized stock or join an IPO on Superdesk?** No. The desk compares prices and shows where a market trades. It sells nothing.
 
 **Is it free?** Some sections are open with no account. Pro is free by invite while the beta lasts, and no card is needed.
 
@@ -194,9 +219,16 @@ Current terms are on the [pricing page](https://superdesk.one/pricing/).
 | DEV | [dev.to/superdesk](https://dev.to/superdesk) |
 | All links | [linktr.ee/superdesk](https://linktr.ee/superdesk) |
 
+## Contributors
+
+<a href="https://github.com/superdesk-one"><img src="https://github.com/superdesk-one.png?size=96" width="48" height="48" alt="superdesk-one"></a>
+<a href="https://github.com/0xfoundev"><img src="https://github.com/0xfoundev.png?size=96" width="48" height="48" alt="0xfoundev"></a>
+
+[superdesk-one](https://github.com/superdesk-one) · [0xfoundev](https://github.com/0xfoundev)
+
 ## Disclaimer
 
-Superdesk is a research tool. Nothing here is financial advice or an offer to buy or sell. Crypto is risky, and you can lose all the money you put in.
+Superdesk is a research tool. Nothing here is financial advice or an offer to buy or sell. Crypto and tokenized stocks are risky, and you can lose all the money you put in.
 
 If Superdesk is useful to you, a ⭐ on this repository helps others find it.
 
