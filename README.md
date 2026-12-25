@@ -2,7 +2,7 @@
 
 # Superdesk
 
-**The research desk for tokenized stocks, RWA, IPOs and crypto: a screener, live charts and 20 market radars in one place.**
+**AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto: a screener, live charts and 20 market radars in one place.**
 
 See what moved, find out who is behind the move, and check what could go wrong before you act.<br>
 Token price against share price · spikes · open interest · funding · liquidations · whales · unlocks · ETF flows.<br>
