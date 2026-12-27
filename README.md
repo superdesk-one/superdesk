@@ -168,6 +168,21 @@ The [Superdesk MCP server](https://superdesk.one/mcp-server/) gives an AI agent 
 
 All tools and answers to common problems are in [mcp/README.md](mcp/README.md).
 
+## Superdesk Play
+
+[Superdesk Play](https://superdesk.one/play/) is a free game that trains you to read the market. Everything in it is demo money: nothing can be deposited or withdrawn.
+
+<a href="https://superdesk.one/play/"><img alt="Superdesk Play, the mission map: short missions, 100 real charts and badges" src="assets/play-map.png" width="100%"></a>
+
+- **100 real charts.** You see a real chart with its name and date hidden and answer where the next 16 candles go: up, down or sideways. Then the answer opens. The candles come from Binance and Hyperliquid.
+- **2 tracks.** Lite has 5 short missions with no jargon. Advanced has 5 on spot and perp CVD, open interest, liquidations, funding and stocks.
+- **Trade check.** Set the entry, the stop and the target and see the risk before you trade.
+- **Badges and points.** They are saved in your Superdesk account.
+
+<a href="https://superdesk.one/play/"><img alt="Superdesk Play, the arena: a real chart with the next 16 candles hidden and 3 answers, up, chop and down" src="assets/play-arena.png" width="100%"></a>
+
+Play in [English](https://superdesk.one/play/) or [Russian](https://superdesk.one/ru/play/).
+
 ## Learn
 
 - [Guide](https://superdesk.one/docs/guide/): a 5-minute quick start and a chapter for every screen
