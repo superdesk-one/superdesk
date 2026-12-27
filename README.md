@@ -126,7 +126,7 @@ What people say and how they bet.
 | Page | What it shows |
 |---|---|
 | [All charts](https://superdesk.one/charts/) | The full list of market charts |
-| [Liquidation heatmap](https://superdesk.one/charts/liquidations/) | Price levels where positions may be closed by force |
+| [Liquidation heatmap](https://superdesk.one/charts/liquidations/) | Crypto liquidations reported by Binance, Bybit and OKX over the past 24 hours, grouped by coin. The map shows completed events. |
 | [Fear and Greed](https://superdesk.one/charts/crypto-fear-and-greed/) | The mood of the crypto market |
 | [Altcoin Season](https://superdesk.one/charts/altcoin-season-index/) | Do altcoins beat Bitcoin now |
 | [Bitcoin Dominance](https://superdesk.one/charts/bitcoin-dominance/) · [USDT Dominance](https://superdesk.one/charts/usdt-dominance/) | Where the weight of the market sits |
