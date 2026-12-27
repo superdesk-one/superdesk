@@ -15,7 +15,7 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 [![Status](https://img.shields.io/badge/status-closed%20beta-ffce54)](#access)
 [![Follow @superdesk_one on X](https://img.shields.io/badge/Follow-%40superdesk__one-000000?logo=x&logoColor=white)](https://x.com/superdesk_one)
 
-**[▶ Open Superdesk](https://superdesk.one)** · [Guide](https://superdesk.one/docs/guide/) · [Stocks & RWA](#tokenized-stocks-rwa-and-ipos) · [All radars](#the-20-radars) · [AI agents](#for-ai-agents) · [Pricing](https://superdesk.one/pricing/) · **[Follow on X](https://x.com/superdesk_one)**
+**[▶ Open Superdesk](https://superdesk.one)** · [Guide](https://superdesk.one/docs/guide/) · [Stocks & RWA](#tokenized-stocks-rwa-and-ipos) · [All radars](#the-20-radars) · [AI agents](#for-ai-agents) · **[Free Claude skills](https://github.com/superdesk-one/superdesk-skills)** · [Pricing](https://superdesk.one/pricing/) · **[Follow on X](https://x.com/superdesk_one)**
 
 <a href="https://superdesk.one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png"><img alt="Superdesk: one desk, the whole market picture. Tokenized stocks, RWA, IPOs and crypto: a screener, charts and 20 radars in 14 languages" src="assets/hero-light.png" width="100%"></picture></a>
 
@@ -142,6 +142,19 @@ Connect a bot once, set the filters, and it writes to you.
 | [@SuperDesk_ai](https://t.me/SuperDesk_ai) | Your own price alerts: a level or a move on any coin |
 
 ## For AI agents
+
+### Try it free: 4 skills for Claude, no API key
+
+Ask Claude "should I buy this coin?" and it often answers from memory. With [**superdesk-skills**](https://github.com/superdesk-one/superdesk-skills) it opens live Superdesk data first: the next token unlock, the trust score, the trend and how much you lose if you are wrong.
+
+```
+/plugin marketplace add superdesk-one/superdesk-skills
+/plugin install superdesk-skills@superdesk
+```
+
+Codex, Cursor and other agents: `npx skills add superdesk-one/superdesk-skills`. No Superdesk account is needed. Research, not investment advice.
+
+### MCP server: all the radars, live
 
 The [Superdesk MCP server](https://superdesk.one/mcp-server/) gives an AI agent the same live radars, read-only. It works with Claude, Claude Code, Cursor, Codex, Windsurf and VS Code.
 
