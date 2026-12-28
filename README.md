@@ -13,6 +13,7 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 [![Languages](https://img.shields.io/badge/languages-14-3b82f6)](#languages)
 [![MCP server](https://img.shields.io/badge/MCP-server-8B98A5)](https://superdesk.one/mcp-server/)
 [![Status](https://img.shields.io/badge/status-closed%20beta-ffce54)](#access)
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![Follow @superdesk_one on X](https://img.shields.io/badge/Follow-%40superdesk__one-000000?logo=x&logoColor=white)](https://x.com/superdesk_one)
 
 **[▶ Open Superdesk](https://superdesk.one)** · [Guide](https://superdesk.one/docs/guide/) · [Stocks & RWA](#tokenized-stocks-rwa-and-ipos) · [All radars](#the-20-radars) · [AI agents](#for-ai-agents) · **[Free Claude skills](https://github.com/superdesk-one/superdesk-skills)** · [Pricing](https://superdesk.one/pricing/) · **[Follow on X](https://x.com/superdesk_one)**
