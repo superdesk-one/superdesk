@@ -32,7 +32,7 @@ Works in the browser, in Telegram and inside your AI agent. Nothing to install.
 | Languages | **14**, the whole interface and not only the home page |
 | SD Score | **1 to 100** for a coin: liquidity, age, supply, attention, support and contract safety |
 | Tools for AI agents | **5** MCP tools and **3** live WebSocket channels |
-| Price during the beta | **$0** for Pro, by invite, no card |
+| Price during the beta | **$0** for Pro: [create an account](https://superdesk.one/join) and it opens at once, no card |
 | Things to install | **0**: it runs in the browser, on a computer and on a phone |
 
 ## Why Superdesk
@@ -58,6 +58,8 @@ The [Stocks & RWA table](https://superdesk.one/tokenized-stocks/) puts every tok
 | Which companies are near a listing? | IPO and pre-IPO markets in the same table |
 
 5 radars have a TradFi side for stocks, ETFs, indices and commodities: [Screener](https://superdesk.one/radar/screener/?market=tradfi), [Trading theses](https://superdesk.one/radar/theses/?market=tradfi), [Daily Read](https://superdesk.one/lab/tradfi-daily-read/), [SuperTrend](https://superdesk.one/radar/supertrend/tradfi/) and [Spikes](https://superdesk.one/radar/spikes/?market=tradfi).
+
+Tokenized gold is on the same page: XAUT and PAXG with price, 24-hour change and volume. The trend of gold, indices and stocks is in [SuperTrend for stocks and indices](https://superdesk.one/radar/supertrend/tradfi/).
 
 A token of a share is not always the share itself: read the provider's documents for the rights it gives. Superdesk shows prices, sells no tokens and is not affiliated with the providers.
 
@@ -215,7 +217,7 @@ Play in [English](https://superdesk.one/play/) or [Russian](https://superdesk.on
 | Plan | What you get | Price |
 |---|---|---|
 | Free | The open sections, with no account. Nine more radars are open in part, 30 minutes late | $0 |
-| Pro | Every radar in full and live, Telegram alerts, watchlist, dashboard | Free by invite during the beta, then $49 a month |
+| Pro | Every radar in full and live, Telegram alerts, watchlist, dashboard | Free during the beta: [create an account](https://superdesk.one/join) and Pro opens at once. Then $49 a month |
 | MCP + PRO | Pro, plus the radars for your AI agent | $79 a month |
 
 Current terms are on the [pricing page](https://superdesk.one/pricing/).
@@ -231,7 +233,7 @@ Current terms are on the [pricing page](https://superdesk.one/pricing/).
 
 **Can I buy a tokenized stock or join an IPO on Superdesk?** No. The desk compares prices and shows where a market trades. It sells nothing.
 
-**Is it free?** Some sections are open with no account. Pro is free by invite while the beta lasts, and no card is needed.
+**Is it free?** Some sections are open with no account. Pro is free while the beta lasts: [create an account](https://superdesk.one/join) and it opens at once. No card is needed.
 
 **Does Superdesk trade for me?** No. Today it shows data and sends alerts. The terminal and the bots are not open yet.
 
