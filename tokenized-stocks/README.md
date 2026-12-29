@@ -1,6 +1,6 @@
 # Tokenized stocks: issuers, venues, data and APIs
 
-Who issues stock tokens, where stock perps trade, and where to get the data. Every entry was opened and checked on **29 December 2026**.
+Who issues stock tokens, where stock perps trade, and where to get the data. Every link was opened on **29 December 2026**. "Not checked yet" means exactly that: we did not confirm it.
 
 A stock token is not always a share. Some are company shares, some are debt, some are certificates that follow a price. That is why the issuer table says what you actually hold.
 
@@ -25,9 +25,9 @@ A stock token is not always a share. Some are company shares, some are debt, som
 | [Coinbase Tokenized Stocks](https://docs.base.org/specifications/b20/tokenized-stocks) | B20 token issued by Coinbase | Base | Eligible countries outside the US |
 | [Dinari dShares](https://dinari.com/) | Token backed 1:1 by securities in a custodial brokerage account | See [docs](https://docs.dinari.com/docs/what-is-dshare) | 92 jurisdictions including the US, says the issuer |
 | [Superstate Opening Bell](https://superstate.com/opening-bell) | Registered company shares | Ethereum, Solana | Wallets that passed KYC |
-| [Figure OPEN](https://figure.com/open) | Shares issued natively on chain | Provenance | Not stated on the page |
-| [ST0x](https://st0x.io) | Token backed by shares, says the issuer | Base, Ethereum, HyperEVM, Robinhood Chain, BNB Chain, 0G | Not stated on the page |
-| [Backpack Securities](https://support.backpack.exchange/exchange/backpack-securities) | Tokenized securities | Not stated on the page | Not in the US, UK, UAE, Japan or on Backpack EU |
+| [Figure OPEN](https://figure.com/open) | Shares issued natively on chain | Provenance | Not checked yet |
+| [ST0x](https://st0x.io) | Token backed by shares, says the issuer | Base, Ethereum, HyperEVM, Robinhood Chain, BNB Chain, 0G | Not checked yet |
+| [Backpack Securities](https://support.backpack.exchange/exchange/backpack-securities) | Tokenized securities | Not checked yet | Not in the US, UK, UAE, Japan or on Backpack EU |
 
 [Securitize](https://securitize.io) is a tokenization firm with transfer agent, broker-dealer and ATS roles. It serves issuers and also shows US stock trading.
 
@@ -76,8 +76,8 @@ Private companies have no public share price, so two venues can show very differ
 | [Hyperliquid info](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits) (covers HIP-3 stock perps) | No | Weight 1,200 a minute per IP |
 | [Lighter](https://docs.lighter.xyz/developers/reference/rate-limits.md) | No for order books | 60 requests a minute |
 | [Variational Omni stats](https://docs.variational.io/technical-documentation/api) | No | 10 requests in 10 seconds per IP |
-| [xStocks public API](https://docs.xstocks.fi/developers/quickstart.md) (assets, proof of reserves, corporate actions) | No for public endpoints | Not stated |
-| [Base tokenized stocks](https://docs.base.org/sdks/tokenized-stocks/overview) (supply, prospectuses, corporate actions) | No | Not stated |
+| [xStocks public API](https://docs.xstocks.fi/developers/quickstart.md) (assets, proof of reserves, corporate actions) | No for public endpoints | Not checked yet |
+| [Base tokenized stocks](https://docs.base.org/sdks/tokenized-stocks/overview) (supply, prospectuses, corporate actions) | No | Not checked yet |
 | [CoinGecko Demo](https://docs.coingecko.com/docs/common-errors-rate-limit) | Yes | 100 calls a minute |
 | [CoinMarketCap Basic](https://coinmarketcap.com/api/pricing/) | Yes | 50 requests a minute, 15,000 credits a month |
 | [0xArchive](https://docs.0xarchive.io/rate-limits) (Hyperliquid and Lighter history) | Yes | 15 requests a second, 50,000 credits a month |
