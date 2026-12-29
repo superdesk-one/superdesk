@@ -60,6 +60,8 @@ The [Stocks & RWA table](https://superdesk.one/tokenized-stocks/?utm_source=gith
 
 Tokenized gold is on the same page: XAUT and PAXG with price, 24-hour change and volume. The trend of gold, indices and stocks is in [SuperTrend for stocks and indices](https://superdesk.one/radar/supertrend/tradfi/?utm_source=github&utm_medium=readme&utm_campaign=superdesk).
 
+**[Who issues stock tokens and what you own](tokenized-stocks/README.md):** 10 issuers, 10 perp venues, pre-IPO markets, free APIs, code, rules and research. 71 links, checked on 29 December 2026.
+
 A token of a share is not always the share itself: read the provider's documents for the rights it gives. Superdesk shows prices, sells no tokens and is not affiliated with the providers.
 
 ## How it works
