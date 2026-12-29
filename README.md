@@ -264,4 +264,4 @@ Current terms are on the [pricing page](https://superdesk.one/pricing/?utm_sourc
 Superdesk is a research tool. Nothing here is financial advice or an offer to buy or sell. Crypto and tokenized stocks are risky, and you can lose all the money you put in.
 
 
-© Superdesk. All rights reserved.
+© Superdesk. Configs and code examples are free to use (MIT). Texts and pictures: read, quote and link, with credit. See the [license](LICENSE.md).
