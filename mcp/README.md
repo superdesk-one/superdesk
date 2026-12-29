@@ -1,6 +1,6 @@
 # Connect Superdesk to your AI agent
 
-The [Superdesk MCP server](https://superdesk.one/mcp-server/) gives an AI agent the live radars of [Superdesk](https://superdesk.one), read-only: it can look at the market, it cannot trade.
+The [Superdesk MCP server](https://superdesk.one/mcp-server/?utm_source=github&utm_medium=readme&utm_campaign=superdesk) gives an AI agent the live radars of [Superdesk](https://superdesk.one?utm_source=github&utm_medium=readme&utm_campaign=superdesk), read-only: it can look at the market, it cannot trade.
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@ The [Superdesk MCP server](https://superdesk.one/mcp-server/) gives an AI agent 
 
 ## 1. Get a key
 
-Sign in at [superdesk.one](https://superdesk.one), open **Account → MCP** and create an API key. The key comes with the [MCP + PRO plan](https://superdesk.one/pricing/).
+Sign in at [superdesk.one](https://superdesk.one?utm_source=github&utm_medium=readme&utm_campaign=superdesk), open **Account → MCP** and create an API key. The key comes with the [MCP + PRO plan](https://superdesk.one/pricing/?utm_source=github&utm_medium=readme&utm_campaign=superdesk).
 
 Put it in place of `YOUR_API_KEY` below. The key is a password: do not commit it to a repository and do not paste it in a chat.
 
@@ -109,7 +109,7 @@ The chat itself cannot send an API key to a custom server, so it does not connec
 | `check_coin` | One coin or a list: the radars it is on, SD Score, trend, funding and open interest |
 | `estimate_price` | The price of a call before you pay with x402, free |
 
-The answers cover the last 24 hours at most. The limits of a key are on the [MCP page](https://superdesk.one/mcp-server/).
+The answers cover the last 24 hours at most. The limits of a key are on the [MCP page](https://superdesk.one/mcp-server/?utm_source=github&utm_medium=readme&utm_campaign=superdesk).
 
 ## Without an account (x402)
 
@@ -144,7 +144,7 @@ asyncio.run(main())
 
 - **The agent is refused.** Check that the header is `Authorization: Bearer` and a space before the key, and that the key is active in **Account → MCP**.
 - **The agent does not see the tools.** Restart the app after you edit the file.
-- **Still stuck?** Write through [superdesk.one](https://superdesk.one).
+- **Still stuck?** Write through [superdesk.one](https://superdesk.one?utm_source=github&utm_medium=readme&utm_campaign=superdesk).
 
 This is market research, not financial advice.
 
