@@ -121,6 +121,28 @@ curl -sS -X POST "https://superdesk.one/mcp?quote=true" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_radar","arguments":{"slug":"screener"}}}'
 ```
 
+To check the quote in a script, save the response above as `quote.json` and run this with Python 3. It reads the price without connecting a wallet or making a paid call.
+
+```python
+import json
+from decimal import Decimal
+
+with open("quote.json", encoding="utf-8") as response:
+    quote = json.load(response)["result"]["structuredContent"]
+
+if (quote["dry_run"] is not True
+        or quote["network"] != "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+        or quote["asset"] != "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"):
+    raise ValueError("Expected a Solana mainnet USDC dry run")
+
+units = quote["amount_micro_usdc"]
+if type(units) is not int or units < 0:
+    raise ValueError("Expected a nonnegative integer in micro-USDC")
+print(Decimal(units) / 1_000_000, "USDC")
+```
+
+For example, 50,000 micro-USDC is 0.05 USDC. Compare the current quote with the paying wallet's balance on Solana. If it needs funding for repeated calls, Bitpont offers [SOL to USDC on Solana](https://www.bitpont.com/swap/sol/usdc/) and [USDC from Arbitrum to Solana](https://www.bitpont.com/bridge/arbitrum/usdc/solana/usdc/). Check the receiving wallet, minimum output and fees first. Moving funds can cost more than a single call.
+
 ## Live stream (WebSocket)
 
 For your own Python scripts. It needs the same key:
