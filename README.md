@@ -20,6 +20,8 @@ No account. Nothing to install.
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![Featured on AgentStack](https://agents.techuis.nl/badge/featured.svg)](https://agents.techuis.nl/tool/superdesk)
 
+<a href="https://www.saashub.com/superdesk-one?utm_source=badge&utm_campaign=badge&utm_content=superdesk-one&badge_variant=color&badge_kind=approved" target="_blank"><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="Superdesk.one badge" width="150" style="max-width: 150px;"/></a>
+
 </div>
 
 ## Superdesk in numbers
